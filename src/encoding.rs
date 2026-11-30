@@ -178,7 +178,7 @@ mod tests {
         assert_eq!(field, b"");
         let (field, rest) = read_lv(rest).unwrap();
         assert_eq!(field, b"678");
-        assert!(rest.is_empty());
+        assert_eq!(rest, []);
     }
 
     #[test]
